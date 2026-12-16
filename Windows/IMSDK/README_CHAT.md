@@ -1,8 +1,8 @@
-# Chat SDK 9.1.7834（Windows）
+# Chat SDK 9.2.7954（Windows）
 
 ## Download Chat SDK
 
-[Download ImSDK_Windows Edition](https://im.sdk.qcloud.com/download/plus/9.1.7834/cross_platform/ImSDK_Windows_9.1.7834.zip)
+[Download ImSDK_Windows Edition](https://im.sdk.qcloud.com/download/plus/9.2.7954/cross_platform/ImSDK_Windows_9.2.7954.zip)
 
 Note: The SDK supports two types of APIs: C and C++. It is strongly recommended that you choose one type of API and avoid mixing it with the other type of API.
 
