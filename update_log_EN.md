@@ -1,6 +1,15 @@
 English | [简体中文](./版本历史.md)
 
 # TIMSDK
+## 9.2.7954 @2026.12.15 - Enhanced Version
+- Cloud user search results can now include custom profile fields.
+- Real-time speech recognition callbacks can now return the chunk type (slice_type).
+- Fixed a crash that could occur when an asynchronous write callback arrived after a socket plugin channel had closed.
+- Fixed an issue where device IDs generated within the same second could be duplicated.
+- Fixed length validation when parsing SSO and Ping responses to prevent out-of-bounds reads.
+- Improved connection handling when the network type cannot be detected. The SDK can now connect using the cached list of push server IP addresses when instructed by the server.
+- Fixed an issue where deletion notifications were handled incorrectly during sync after signing back in if a group notification message had been deleted while offline.
+
 ## 9.1.7834 @2026.11.13 - Enhanced Version
 ### SDK
 - Fixed an issue where the search time range was ignored when searchCursor was passed to searchCloudMessages for paginated searches within a specified conversation.
