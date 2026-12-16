@@ -1,6 +1,26 @@
 English | [简体中文](./版本历史.md)
 
 # TIMSDK
+## 9.2.7954 @2026.12.15 - Enhanced Version
+### IMSDK
+- [Android / iOS / Harmony / Flutter] Cloud user search results can now include custom profile fields.
+- [All platforms] Text encryption and decryption callbacks now provide the original conversation context.
+- [All platforms] Real-time speech recognition callbacks can now return the chunk type (`slice_type`).
+- [All platforms] Fixed a crash caused by an asynchronous write callback arriving after a socket plugin channel had closed.
+- [Android / iOS / Harmony / C API] Fixed an issue where device IDs generated in the same second could be identical.
+- [All platforms] Fixed length validation in SSO and Ping response parsing to prevent out-of-bounds reads.
+- Improved connection handling when the network type cannot be detected. The SDK can use the cached list of push server IP addresses when configured by the server.
+- Fixed an issue with deletion notifications during synchronization after signing back in when a group tip message had been deleted while offline.
+### Flutter SDK
+- Added Swift Package Manager integration for iOS and macOS while retaining CocoaPods support.
+- Migrated the web layer to `dart:js_interop`, added WASM support, and improved static analysis and the publishing workflow.
+- Fixed an issue where downloads could fail to complete after the `downloadMessage` progress callback fired.
+- Fixed a crash in `V2TimConversation.fromJson` when the `conv_recv_opt` field was missing.
+### Push Notifications
+- Added a field to the push protocol to indicate vendor capabilities.
+- Updated the standalone TIMPush SDK to support the revised `OfflinePushInfo` structure.
+- Restored iOS 10.0 as the minimum supported iOS version for TIMPush.
+
 ## 9.1.7834 @2026.11.13 - Enhanced Version
 ### SDK
 - Fixed an issue where the search time range was ignored when searchCursor was passed to searchCloudMessages for paginated searches within a specified conversation.
